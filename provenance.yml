@@ -5,12 +5,24 @@ artifacts:
   agentic-access/amazon-xray-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-xray-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-xray-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-xray-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-xray-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-xray-creategroup-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-xray-creategroup-api
@@ -209,6 +221,30 @@ artifacts:
   collections/amazon-xray.postman_collection.json:
     method: derived
     evidence: openapi/amazon-xray
+  compliance/amazon-xray-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-xray-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-xray-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-license/amazon-xray-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  data-model/amazon-xray-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-xray-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-xray-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-xray-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/xray-alias-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -542,6 +578,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-xray-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -551,7 +590,187 @@ artifacts:
   json-ld/amazon-xray-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-xray-batch-get-traces-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-batch-get-traces-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-create-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-create-group-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-create-sampling-rule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-create-sampling-rule-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-delete-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-delete-group-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-delete-resource-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-delete-resource-policy-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-delete-sampling-rule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-delete-sampling-rule-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-encryption-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-encryption-config-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-group-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-groups-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-groups-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-events-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-events-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-impact-graph-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-impact-graph-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-summaries-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-insight-summaries-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-sampling-rules-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-sampling-rules-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-sampling-statistic-summaries-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-sampling-statistic-summaries-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-sampling-targets-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-sampling-targets-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-service-graph-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-service-graph-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-time-series-service-statistics-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-time-series-service-statistics-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-trace-graph-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-get-trace-graph-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-list-resource-policies-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-list-resource-policies-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-list-retrieved-traces-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-encryption-config-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-encryption-config-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-resource-policy-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-resource-policy-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-telemetry-records-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-telemetry-records-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-trace-segments-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-put-trace-segments-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-start-trace-retrieval-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-tag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-xray-trace-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-untag-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-update-group-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-update-group-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-update-sampling-rule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-xray-update-sampling-rule-result-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/xray-alias-list-schema.json:
@@ -1949,7 +2168,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2018,110 +2237,123 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-xray-openapi-original.yaml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
-  openapi/_original/amazon-xray-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-xray-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-xray-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-xray-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-xray-mcp.yml:
+    method: derived
+    evidence: declared in the artifact
   openapi/amazon-xray-creategroup-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-createsamplingrule-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-delete-group-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-deleteresourcepolicy-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-deletesamplingrule-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-encryptionconfig-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-get-group-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-getsamplingrules-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-groups-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-insight-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-insightevents-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-insightimpactgraph-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-insightsummaries-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-list-tags-for-resource-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-listresourcepolicies-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-operations-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-xray-putencryptionconfig-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-putresourcepolicy-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-sampling-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-samplingstatisticsummaries-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-samplingtargets-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-service-graph-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-tag-resource-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-telemetryrecords-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-timeseriesservicestatistics-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-tracegraph-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-traces-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-tracesegments-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-tracesummaries-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-xray-untag-resource-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-update-group-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: harvested
+    evidence: declared in the artifact
   openapi/amazon-xray-updatesamplingrule-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-xray-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-xray-patterns.yml:
     method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    evidence: declared in the artifact
   plans/amazon-xray-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
@@ -2221,10 +2453,16 @@ artifacts:
   postman/amazon-xray-updatesamplingrule-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-xray-updatesamplingrule-api
+  privacy/amazon-xray-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-xray-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-xray-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-xray-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-xray-spectral-rules.yml:
@@ -2239,12 +2477,43 @@ artifacts:
   security/amazon-xray-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-xray-analyze-traces.md:
+    method: unknown
+    evidence: no authorship recorded
+  skills/amazon-xray-manage-sampling-rules.md:
+    method: unknown
+    evidence: no authorship recorded
   sla/amazon-xray-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/xray-2016-04-12.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/xray/service/2016-04-12/xray-2016-04-12.json
+      (sha256 f87a62705376, fetched 2026-11-11T21:16:30+00:00)
+  terms/amazon-xray-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-xray-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-xray-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-xray-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-xray-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-xray-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-xray-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-xray-well-known.yml:
     method: unknown
     evidence: no authorship recorded
