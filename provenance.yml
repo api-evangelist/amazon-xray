@@ -2168,7 +2168,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -2238,6 +2238,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-xray-lifecycle.yml:
@@ -2486,9 +2489,6 @@ artifacts:
   skills/amazon-xray-manage-sampling-rules.md:
     method: unknown
     evidence: no authorship recorded
-  sla/amazon-xray-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   smithy/xray-2016-04-12.json:
     method: harvested
     evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/xray/service/2016-04-12/xray-2016-04-12.json
